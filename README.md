@@ -17,7 +17,7 @@ My name is Demyan
 Languages:Russian/English
 
 
-##  💻 Im an cyber security specialist and CEO of 2 global self codded projects named as Shadow Fight 2 Rating Hack and Google auth avoid system in this project
+##  💻 Im an cyber security specialist
 
 ## 🎮 Hobies:
  🔑 Learning info about cyber security
